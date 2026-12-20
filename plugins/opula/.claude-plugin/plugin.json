@@ -1,9 +1,9 @@
 {
   "name": "opula",
   "description": "Turn Claude into your own wealth analyst. Track net worth across stocks, cash, deposits and physical assets, run FIRE projections, and settle your month-end ledger with deterministic numbers.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "author": {
-    "name": "Evan Moon",
+    "name": "Opula",
     "email": "support@opula.io",
     "url": "https://opula.io"
   },
