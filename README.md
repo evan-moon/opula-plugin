@@ -18,7 +18,7 @@ In Claude (web chat, Desktop Chat tab, or Cowork):
 In Claude Code:
 
 ```bash
-/plugin marketplace add evan-moon/opula-plugin
+/plugin marketplace add opula-io/opula-plugin
 /plugin install opula@opula
 ```
 
