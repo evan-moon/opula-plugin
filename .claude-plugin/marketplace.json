@@ -1,27 +1,27 @@
 {
   "name": "opula",
   "owner": {
-    "name": "Evan Moon",
+    "name": "Opula",
     "email": "support@opula.io",
     "url": "https://opula.io"
   },
   "metadata": {
     "description": "Personal wealth analyst for Claude",
-    "version": "0.5.0"
+    "version": "0.5.1"
   },
   "plugins": [
     {
       "name": "opula",
       "source": "./plugins/opula",
       "description": "Turn Claude into your own wealth analyst. Track net worth across stocks, cash, deposits and physical assets, run FIRE projections, and settle your month-end ledger with deterministic numbers.",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "author": {
-        "name": "Evan Moon",
+        "name": "Opula",
         "email": "support@opula.io",
         "url": "https://opula.io"
       },
       "homepage": "https://opula.io",
-      "repository": "https://github.com/evan-moon/opula-plugin",
+      "repository": "https://github.com/opula-io/opula-plugin",
       "license": "MIT",
       "keywords": [
         "finance",
